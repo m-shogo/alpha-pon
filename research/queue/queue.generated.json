@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-09-21",
+  "asOf": "2026-12-07",
   "weights": {
     "roiNormalizationBps": 300,
     "expectedRoi": 0.25,

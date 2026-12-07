@@ -2,8 +2,8 @@
 
 > このファイルは生成物です。直接編集しないでください（`pnpm research:dashboard` で再生成）。
 
-- 基準日 (asOf): 2026-09-21
-- 生成時刻: 2026-09-21T00:47:51.939Z
+- 基準日 (asOf): 2026-12-07
+- 生成時刻: 2026-12-07T09:19:01.419Z
 - Edge: 3 件 / Historical Analog: 0 件 / Counterfactual: 0 件 / Confounder: 0 件
 - 整合性: エラー 0 件 / 警告 0 件
 
@@ -55,9 +55,9 @@ _該当なし_
 
 ## Checkpoint（次回はここから）
 
-- sequence: 3（保存: 2026-08-27T18:12:27+09:00 / chatgpt-hourly）
-- 今回行った研究: Known-Bad Event Repricingを独立Edgeから外し、Misconduct Overreaction Recovery Edgeの正式イベント後secondary repricing/timing filterへ統合した。初期shock、実害評価、正式イベント、remediation、回復を1本のissuer timelineで研究し、同一不祥事の二重sample化を防ぐ。旧Known-Bad Edgeはprovenance保持のためdeprecatedとし、独立short Promotionを停止した。
-- 不足データ: 不祥事ごとにinitial shockからformal event、remediation、D+120 outcomeまでを同一sample IDで結ぶincident timeline contract / formal eventのknown fact/new fact差分、publicObservedAt、firstExecutableAtのPIT復元 / event直前entry、event後first executable、D+1、D+3、D+5のentry timing比較 / 旧idiosyncratic-shock 27候補と旧Known-Bad候補の重複除去・outcome-blind replay / Sanrio calibration timelineと成功・非回復・悪化・negative controlを含む120件以上のsample / Owner Web UIでResearch Dashboard / Log / Checkpoint / Analog / Outcomeを統合表示するread-only research surface
+- sequence: 4（保存: 2026-12-07T09:15:38Z / chatgpt-hourly）
+- 今回行った研究: 9銘柄の日常監視とResearch OSの封印期間を分離し、SBI目標株価変更の正式検証に必要な未封印データを特定した。 日常運用の配送確認と正式研究のデータ境界を記録。前回の不祥事統合研究の未解決事項は維持。
+- 不足データ: 不祥事ごとにinitial shockからformal event、remediation、D+120 outcomeまでを同一sample IDで結ぶincident timeline contract / formal eventのknown fact/new fact差分、publicObservedAt、firstExecutableAtのPIT復元 / event直前entry、event後first executable、D+1、D+3、D+5のentry timing比較 / 旧idiosyncratic-shock 27候補と旧Known-Bad候補の重複除去・outcome-blind replay / Sanrio calibration timelineと成功・非回復・悪化・negative controlを含む120件以上のsample / Owner Web UIでResearch Dashboard / Log / Checkpoint / Analog / Outcomeを統合表示するread-only research surface / 2025-06-30以前のSBI目標引き下げ事例と原文、公表時刻、分割調整済OHLCV、TOPIX、同時材料。 / 固定ChatGPT Pageの正規読み書き手段。既存研究ダッシュボードは生成物で手編集禁止。
 - 次回研究候補:
   - `ex-rights-overreaction-recovery` — 現在の別系統A優先Edge。AEON/J Trust live observationとhistorical権利落ちuniverseをPIT接続してresidual dropと回復率を実測する。
   - `misconduct-overreaction-recovery` — Known-Badを統合した単一不祥事EdgeとしてSanrioをphase1〜phase5へPIT再構成し、旧候補を勝ち事例だけ選ばず移行する。
